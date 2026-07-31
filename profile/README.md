@@ -31,4 +31,4 @@ We are a language infrastructure company building the AI layer for the Odia lang
 ## Connect
 
 - Twitter/X: [@maelisresearch](https://x.com/maelisresearch)
-- Hugging Face: [maelis-research](https://huggingface.co/maelis-research)
+- Hugging Face: [MaelisResearch](https://huggingface.co/MaelisResearch)
