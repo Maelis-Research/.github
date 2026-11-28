@@ -1,3 +1,5 @@
+![Maelis Research - language intelligence for Odia](https://raw.githubusercontent.com/Maelis-Research/.github/main/assets/maelis_org_card_banner.webp)
+
 # Maelis Research
 
 **Language intelligence for Odia and low-resource Indian languages.**
